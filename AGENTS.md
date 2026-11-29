@@ -34,3 +34,5 @@ Write visitor-facing copy to the [Unslop](https://github.com/cursor/plugins/blob
 - Sentence-case headings and straight quotes.
 - State what the product does, or a number, instead of how it feels.
 - Group things in their natural number rather than threes by habit.
+
+Then run the `humanizer` skill (`.agents/skills/humanizer`, linked into `.claude/skills`) on the draft before you finish. Use it for page copy, the README and PR descriptions, but not for code or code comments. Where it and the rules above disagree, the rules above win. The skill is a pinned copy of [blader/humanizer](https://github.com/blader/humanizer) v4.0.0. To update it, copy `SKILL.md` and `LICENSE` again and check its CHANGELOG.
