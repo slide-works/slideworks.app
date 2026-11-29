@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · SlideWorks</title>
+<meta name="description" content="What SlideWorks, its hosted service and its phone app collect, why, who else sees it, and how to have it deleted.">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1424" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://slideworks.app/privacy">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="/tokens.css">
+<link rel="stylesheet" href="/site.css">
+<script>
+  // Apply a saved theme before first paint, the same as the home page.
+  try { const t = localStorage.getItem('sw-theme'); if (t) document.documentElement.dataset.theme = t; } catch {}
+</script>
+<style>
+  .policy { max-width: 46rem; margin: 0 auto; padding: 4rem clamp(16px, 4vw, 32px) 6rem; line-height: 1.7; }
+  .policy h1 { margin: 0 0 .5rem; }
+  .policy h2 { margin: 2.2em 0 .5em; font-size: 1.35rem; }
+  .policy p, .policy ul { margin: 0 0 1em; }
+  .policy ul { padding-left: 1.4em; }
+  .policy li { margin-bottom: .35em; }
+  .policy a { text-decoration: underline; }
+  .policy .updated { color: var(--color-muted); }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="mark-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--grad-a)"/><stop offset="1" style="stop-color:var(--grad-b)"/></linearGradient>
+    <symbol id="i-mark" viewBox="0 0 26 26"><rect width="26" height="26" rx="7" fill="url(#mark-g)"/><rect x="8" y="6" width="13" height="9" rx="1.6" style="fill:var(--mark-fg);opacity:.55"/><rect x="5" y="9.5" width="13" height="9" rx="1.6" style="fill:var(--mark-fg)"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/"><svg class="mark" viewBox="0 0 26 26" aria-hidden="true"><use href="#i-mark"/></svg>SlideWorks</a>
+    <div class="nav-spacer"></div>
+    <nav class="nav-links" aria-label="Site">
+      <a href="https://docs.slideworks.app">Docs</a>
+      <a href="https://github.com/slide-works/slideworks">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main class="policy">
+<h1>Privacy policy</h1>
+<p class="updated">Last updated 29 November 2026</p>
+
+<p>SlideWorks is open-source presentation software. This policy covers the hosted service at <code>prod.slideworks.app</code> and <code>slideworks.live</code>, the SlideWorks phone app for Android and iOS, and this website. In this policy, "we" means the SlideWorks project, which runs the hosted service.</p>
+<p>Anyone can also run SlideWorks on their own server. If your organisation does, it decides what is stored and for how long, and you should ask it about your data.</p>
+
+<h2>Presenters</h2>
+<p>To make or present decks you sign in with Google. Google gives us your email address, your name and your profile picture, and nothing else from your Google account. We use them to sign you in, to show who made or shared a deck, and to let an admin approve new accounts.</p>
+<p>We store the decks you make: slide text, speaker notes, images and templates you upload, poll and Q&amp;A settings, and translations of your slides. We also store who each deck is shared with. When you share a deck with someone's email address, we send that person one email about it. Each email has a link to stop further share emails to that address.</p>
+<p>If you connect an AI agent over MCP, the agent can read and change your decks with the access you approve. The agent's provider handles what you send it under its own privacy policy.</p>
+
+<h2>Audience members</h2>
+<p>Guests join a talk from a QR code or a join code. You don't need an account. Your browser gets a cookie holding a random guest ID, so your vote counts once and your questions and upvotes stay yours. That ID doesn't contain your name or email address.</p>
+<p>We store what you send in a talk: poll answers, word cloud and open text entries, questions, upvotes and reactions. The presenter and the room see answers and questions as the presenter chooses to show them. Nobody, including the presenter, can see which guest asked a question or cast a vote.</p>
+
+<h2>The phone app</h2>
+<ul>
+  <li><strong>Microphone.</strong> Live subtitles turn your speech into text on your phone. The audio is never uploaded or kept. The text is sent to the talk so guests can read it.</li>
+  <li><strong>Camera.</strong> The app uses the camera only to scan the code on your laptop when you sign in. It doesn't take or keep pictures.</li>
+  <li><strong>Sign-in.</strong> The app keeps a sign-in key in your phone's secure storage. Signing out removes it.</li>
+  <li><strong>Crash reports.</strong> When the app crashes, it sends a crash report to <a href="https://sentry.io/privacy/">Sentry</a> so we can fix the bug. Reports hold technical details such as the error, the app version and the phone model. They don't include your name, email address, deck content or IP address.</li>
+</ul>
+<p>The app has no ads, no advertising ID and no analytics or tracking tools.</p>
+
+<h2>Who else handles data</h2>
+<ul>
+  <li><strong>Google</strong> handles sign-in, under <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</li>
+  <li><strong>Sentry</strong> receives the phone app's crash reports.</li>
+  <li><strong>Our email provider</strong> sends share emails.</li>
+  <li><strong>Our hosting providers</strong> run the servers, and <strong>Cloudflare</strong> serves this website. They see technical request details, such as IP addresses, to deliver and protect the service.</li>
+</ul>
+<p>We don't sell personal data or share it for advertising.</p>
+
+<h2>Security and retention</h2>
+<p>All traffic to the hosted service and this website is encrypted in transit (HTTPS). We keep your account and decks until you ask us to delete them. Guest answers and questions are kept with the deck they were given in, and are deleted with it. Server logs are kept for a short time for troubleshooting.</p>
+
+<h2 id="delete-account">Deleting your data</h2>
+<p>To have your account and your decks deleted, open an issue on <a href="https://github.com/slide-works/slideworks/issues/new?title=Account%20deletion%20request">SlideWorks' GitHub issue tracker</a> titled "Account deletion request". Don't put your email address or other personal details in the issue. We will reply there with a private way to confirm the account is yours. Once it's confirmed, we delete your account, your profile picture and your decks within 30 days. Answers you gave as a guest aren't linked to you, so we can't find them by person. They're deleted when the presenter's deck is deleted.</p>
+
+<h2>Children</h2>
+<p>SlideWorks is not directed at children under 13, and we don't knowingly collect data from them.</p>
+
+<h2>Changes and contact</h2>
+<p>We will update this page when SlideWorks changes what it collects, and the date at the top shows the latest version. For questions about this policy, use <a href="https://github.com/slide-works/slideworks/issues">SlideWorks' GitHub issue tracker</a>. Don't include personal details in a public issue.</p>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a class="brand small" href="/"><svg class="mark" viewBox="0 0 26 26" aria-hidden="true"><use href="#i-mark"/></svg>SlideWorks</a>
+    <nav aria-label="Footer">
+      <a href="https://docs.slideworks.app">Docs</a>
+      <a href="https://github.com/slide-works/slideworks">GitHub</a>
+      <a href="/privacy">Privacy</a>
+      <span>MIT licensed</span>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
