@@ -112,6 +112,28 @@ a.card { display: block; color: inherit; }
 a.card:hover { text-decoration: none; }
 a.card h3 { color: var(--color-text); }
 
+/* ---------- intro video ---------- */
+.watch .sec-head { margin-inline: auto; text-align: center; }
+.watch .sec-lede { margin-inline: auto; }
+.video { margin: 0 auto; max-width: 960px; }
+.video-frame, .video-play {
+  position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden;
+  border: 1px solid var(--color-border); background: #0b1024; box-shadow: var(--shadow-lg);
+}
+.video-play { padding: 0; cursor: pointer; font: inherit; color: inherit; }
+.video-play:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 4px; }
+.video-play img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .3s ease; }
+.video-play:hover img { transform: scale(1.015); }
+.video-btn {
+  position: absolute; left: 50%; top: 50%; width: 76px; height: 76px; margin: -38px 0 0 -38px; border-radius: 50%;
+  display: grid; place-items: center; color: #fff; background: linear-gradient(120deg, var(--grad-a), var(--grad-b));
+  box-shadow: 0 10px 30px rgb(0 0 0 / .35); transition: transform .2s ease;
+}
+.video-btn svg { width: 30px; height: 30px; margin-left: 4px; }
+.video-play:hover .video-btn { transform: scale(1.08); }
+.video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video figcaption { margin-top: .9rem; text-align: center; font-size: .85rem; color: var(--color-muted); }
+
 /* ---------- browser + phone chrome ---------- */
 .browser { border-radius: 14px; overflow: hidden; border: 1px solid var(--color-border); background: var(--color-surface); box-shadow: var(--shadow-lg); margin: 0; }
 .browser-bar { display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: var(--color-surface-2); border-bottom: 1px solid var(--color-border); min-width: 0; }
