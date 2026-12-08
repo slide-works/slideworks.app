@@ -1025,9 +1025,24 @@
     } catch {}
   }));
 
+  /* ---------------------------------------------------------------- intro video */
+  // Nothing loads from YouTube until the visitor presses play.
+  $$('.video-play').forEach(b => b.addEventListener('click', () => {
+    const f = document.createElement('iframe');
+    f.src = `https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0`;
+    f.title = b.dataset.title;
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    const box = document.createElement('div');
+    box.className = 'video-frame';
+    box.append(f);
+    b.replaceWith(box);
+    f.focus();
+  }));
+
   /* ---------------------------------------------------------------- reveal on scroll */
   {
-    const els = $$('.sec-head, #languages .lg-lv, #languages .vs, .steps3, .session, .pal-picker, .pal-stage, .templates, .app, .feature-row, .tools-more, .attn, .pains-turn, .present-wrap, .journey4, .screens2, .roadmap, .start-grid, .pillars .cards');
+    const els = $$('.sec-head, #languages .lg-lv, #languages .vs, .steps3, .session, .pal-picker, .pal-stage, .templates, .app, .feature-row, .tools-more, .attn, .pains-turn, .present-wrap, .journey4, .screens2, .roadmap, .start-grid, .pillars .cards, .video');
     els.forEach(el => el.classList.add('rv'));
     const io = new IntersectionObserver(entries => entries.forEach(e => {
       if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
