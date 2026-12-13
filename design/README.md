@@ -2,11 +2,11 @@
 
 Reference material for anything that should look like SlideWorks: the website, the docs, a social post or a slide.
 
-These are placeholders (SW-105). The palette is **Cobalt**, the default from SW-1 D4 and SW-2 D2; the type is **Plus Jakarta Sans** for headings and **Inter** for body text. The mark is a stand-in (two stacked slides on a cobalt gradient square) until a real one is designed.
+The palette is **Cobalt**, the default from SW-1 D4 and SW-2 D2; the type is **Plus Jakarta Sans** for headings and **Inter** for body text. The mark is the app store icon: a slide with a second one behind it and a yellow live dot. It comes from the brand kit in [`slide-works/slideworks`](https://github.com/slide-works/slideworks), under `design/brand/`, which also has lockups and the icon at every standard size.
 
 | Path | What it is |
 |---|---|
-| `brand/favicon.svg` | The mark, switching between light and dark with the visitor's theme. |
+| `brand/favicon.svg` | The mark, copied from the brand kit's `logo/favicon.svg`. `site/favicon.svg` is a copy. |
 | `tokens/tokens.css` | Website tokens: colour, fonts, radii and shadows, light and dark. `site/tokens.css` is a copy. |
 | `social/og-card.html` | The 1200×630 social card. `social/og-image.png` and `site/og-image.png` are its screenshot. |
 
@@ -22,9 +22,9 @@ These are placeholders (SW-105). The palette is **Cobalt**, the default from SW-
 | `--color-accent` | `#2f5bea` | `#7f9cff` | Primary actions, links, focus |
 | `--color-accent-soft` | `#e6ecfd` | `#1d2a5c` | Selected and hover backgrounds |
 
-The brand gradient for the mark and highlighted headline words is `#2f5bea → #1e3a8a` in light and `#7f9cff → #4f74f5` in dark.
+The gradient for highlighted headline words is `#2f5bea → #1e3a8a` in light and `#7f9cff → #4f74f5` in dark. The mark has its own `--mark-*` tokens.
 
 ## To do
 
-- A real mark, logo lockups and a 512×512 avatar for the GitHub org.
+- Put the new mark on the GitHub org's avatar (`png/app-icon-500.png` in the brand kit).
 - Replace the live mock-ups on the page with the shipped screens where they differ, once the first release is out.
