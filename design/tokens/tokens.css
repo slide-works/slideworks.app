@@ -13,7 +13,11 @@
   --color-accent-deep: #1e3a8a;
   --grad-a: #2f5bea;
   --grad-b: #1e3a8a;
+  --mark-a: #3d6bf5;
+  --mark-b: #1e3a8a;
   --mark-fg: #ffffff;
+  --mark-title: #2f5bea;
+  --mark-line: #cbd5f5;
   --color-ok: #18794e;
   --color-ok-soft: #e3f4ea;
   --color-bad: #c0362c;
@@ -44,7 +48,11 @@
     --color-accent-deep: #c3d0ff;
     --grad-a: #7f9cff;
     --grad-b: #4f74f5;
-    --mark-fg: #0b1433;
+    --mark-a: #7f9cff;
+    --mark-b: #4f74f5;
+    --mark-fg: #0b1020;
+    --mark-title: #a5b8ff;
+    --mark-line: #4a5578;
     --color-ok: #4ade80;
     --color-ok-soft: #10301d;
     --color-bad: #f87171;
@@ -69,7 +77,11 @@
   --color-accent-deep: #c3d0ff;
   --grad-a: #7f9cff;
   --grad-b: #4f74f5;
-  --mark-fg: #0b1433;
+  --mark-a: #7f9cff;
+  --mark-b: #4f74f5;
+  --mark-fg: #0b1020;
+  --mark-title: #a5b8ff;
+  --mark-line: #4a5578;
   --color-ok: #4ade80;
   --color-ok-soft: #10301d;
   --color-bad: #f87171;

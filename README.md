@@ -7,7 +7,7 @@ The page is built from the design mockups in [`slide-works/slideworks/design`](h
 | Folder | What it is |
 |---|---|
 | [`site/`](site/) | The website. Plain HTML, CSS and JS with no build step: `index.html` (the page, plus the sample deck in a `<template>`), `site.css` (the page), `slides.css` (the slide engine and the four palettes), `site.js` (the player, the agent session, the gallery, the palette picker, the template editor, the presenter, the live poll, the word cloud and the Q&A), `tokens.css`, `og-image.png`, `favicon.svg`, `robots.txt` and `sitemap.xml`. |
-| [`design/`](design/) | Reference assets: the placeholder mark, the design tokens and the social card. See [`design/README.md`](design/README.md). |
+| [`design/`](design/) | Reference assets: the mark, the design tokens and the social card. See [`design/README.md`](design/README.md). |
 
 ## Run it locally
 
